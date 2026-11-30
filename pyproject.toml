@@ -8,7 +8,8 @@ dynamic = ["version"]
 description = 'Pydantic models for the Zarr file format'
 readme = { file = "README.md", content-type = "text/markdown" }
 requires-python = ">=3.12"
-license = "MIT"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 keywords = ["zarr", "pydantic"]
 authors = [{ name = "Davis Bennett", email = "davis.v.bennett@gmail.com" }]
 maintainers = [{ name = "David Stansby" }]
